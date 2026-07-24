@@ -367,3 +367,9 @@ footer{
 .dark-mode .gallery h2{
     color:#66b3ff;
 }
+.visitor-counter{
+    text-align:center;
+    margin:30px;
+    padding:15px;
+    font-size:20px;
+}
